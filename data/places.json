@@ -1,0 +1,2442 @@
+{
+  "project": {
+    "id": "echo-strata",
+    "title": "回声地层",
+    "title_en": "Echo Strata",
+    "version": "0.2.0",
+    "design_principle": "A place is explored through sourced spatial and sonic traces, then reinterpreted through visitor-authored composition.",
+    "status": "nine-place-atlas",
+    "listening_cycle_note": "24-hour listening cycle is a curatorial sequence authored for this work, not recording timestamps or verified local time-of-day."
+  },
+  "places": [
+    {
+      "id": "lakjavik-iceland",
+      "title": "Lækjavík 海岸",
+      "subtitle": "EAST ICELAND · COASTAL TRACE",
+      "coordinates": {
+        "latitude": 64.471116,
+        "longitude": -14.4982,
+        "precision": "source camera location"
+      },
+      "story": "海浪、黑色海岸与低云构成这段声景。影像与现场录音均取自冰岛 Lækjavík 海滩，乐谱随潮声进入微缩地形。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "coast",
+        "backdrop_image": "/assets/sample/lakjavik-still.jpg",
+        "backdrop_video": "/assets/sample/lakjavik-waves.webm",
+        "palette": [
+          "#102B3B",
+          "#607F83",
+          "#D6AA75"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "black-sand shelf",
+          "basalt cliffs",
+          "sea stacks",
+          "ice shard",
+          "falling cascade",
+          "tide ring",
+          "foam motes",
+          "wind ribbons",
+          "beacon",
+          "echo stones"
+        ]
+      },
+      "audio": {
+        "field_recording": "/assets/sample/lakjavik-waves.webm",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_waves_at_L%C3%A6kjavik_beach,_Iceland.webm",
+        "creator": "Alexander Grebenkov",
+        "license": "CC BY 3.0",
+        "authored_rule": "创作者设定的缓慢五声音型；地点坐标用于定位素材，不直接推导音高。",
+        "music_rule": {
+          "scale_notes": [
+            "D4",
+            "F4",
+            "G4",
+            "A4",
+            "C5",
+            "D5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.37
+            },
+            null,
+            {
+              "note": 1,
+              "velocity": 0.27
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.34
+            },
+            null,
+            {
+              "note": 4,
+              "velocity": 0.38
+            },
+            {
+              "note": 3,
+              "velocity": 0.3
+            },
+            null
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 1,
+              "velocity": 0.28
+            },
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.34
+            },
+            {
+              "note": 2,
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 4,
+              "velocity": 0.37
+            },
+            {
+              "note": 5,
+              "duration": "4n",
+              "velocity": 0.32
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 5,
+              "velocity": 0.34
+            },
+            null,
+            {
+              "note": 4,
+              "velocity": 0.31
+            },
+            {
+              "note": 3,
+              "duration": "4n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 2,
+              "velocity": 0.27
+            },
+            {
+              "note": 1,
+              "velocity": 0.25
+            },
+            {
+              "note": 0,
+              "duration": "2n",
+              "velocity": 0.31
+            }
+          ],
+          "chord_progression": [
+            [
+              "D3",
+              "A3",
+              "D4",
+              "F4"
+            ],
+            [
+              "Bb2",
+              "F3",
+              "Bb3",
+              "D4"
+            ],
+            [
+              "C3",
+              "G3",
+              "C4",
+              "G4"
+            ],
+            [
+              "Bb2",
+              "F3",
+              "Bb3",
+              "D4"
+            ]
+          ],
+          "bass_notes": [
+            "D2",
+            "A2",
+            "Bb1",
+            "F2",
+            "C2",
+            "G2",
+            "Bb1",
+            "F2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "A3",
+            "C4",
+            "D4",
+            "F4",
+            "G4"
+          ],
+          "counter_pattern": [
+            null,
+            2,
+            null,
+            null,
+            1,
+            null,
+            2,
+            null,
+            3,
+            null,
+            2,
+            null,
+            null,
+            1,
+            null,
+            0
+          ],
+          "tempo_bpm": 56,
+          "swing": 0.1,
+          "lead_step": "8n",
+          "bass_step": "2n",
+          "arrangement": {
+            "lead": {
+              "label": "冷玻璃 FM 钟音",
+              "wave": "sine",
+              "harmonicity": 3.2,
+              "modulation_index": 2.1,
+              "attack": 0.012,
+              "decay": 0.66,
+              "release": 1.55,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "柔亮三角回应",
+              "wave": "triangle8",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "长呼吸和弦",
+              "wave": "sine",
+              "attack": 0.9,
+              "release": 2.8,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "深潮低音",
+              "wave": "triangle",
+              "filter_hz": 245,
+              "attack": 0.06,
+              "release": 0.9,
+              "volume_db": -19
+            },
+            "delay_wet": 0.13,
+            "reverb_wet": 0.24
+          }
+        }
+      },
+      "country": {
+        "name": "冰岛"
+      },
+      "art_direction": {
+        "title": "天气是一种可进入的建筑",
+        "text": "灵感来自 Olafur Eliasson《The weather project》对雾、镜面与单色光的空间实验。此处把原则转成原创的低太阳、青色边缘光与薄雾；不是复制装置，也不把它误称为当地传统。",
+        "reference": "Olafur Eliasson · Studio Olafur Eliasson",
+        "source_url": "https://olafureliasson.net/artwork/the-weather-project-2003/image/7560",
+        "lens_name": "Eliasson · 天气装置",
+        "lens_principle": "光、雾与倒影把观看变成空间体验",
+        "mechanism_id": "beacon",
+        "mechanism_label": "✧ 扫描冰晶",
+        "mechanism_on": "灯塔开始扫描",
+        "mechanism_off": "停止扫描冰晶"
+      },
+      "curatorial_phase": "00:00 · 极地午夜"
+    },
+    {
+      "id": "daikakuji-kyoto",
+      "title": "大觉寺 · 鸮鸣地板",
+      "subtitle": "KYOTO, JAPAN · A WOODEN SONIC TRACE",
+      "coordinates": {
+        "latitude": 35.0683,
+        "longitude": 135.6779,
+        "precision": "Daikaku-ji temple coordinate"
+      },
+      "story": "大觉寺官方介绍称，村雨回廊的莺鸣地板会在有人踩过时发声，用来警示入侵者。建筑因此不只是容纳声音，也把脚步变成信号——这是一座会听的建筑。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "garden",
+        "palette": [
+          "#121D36",
+          "#687A67",
+          "#E9B981"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "temple pagoda",
+          "vermilion torii",
+          "pine trees",
+          "stone lantern",
+          "stepping stones",
+          "arched bridge",
+          "moon pond",
+          "wind chimes",
+          "moss garden",
+          "fireflies"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/6/69/Kyoto_Daikakuji_Nightingale_Floor_SDR008.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kyoto_Daikakuji_Nightingale_Floor_SDR008.ogg",
+        "creator": "Fg2 (attributed on Wikimedia Commons)",
+        "license": "Public domain",
+        "authored_rule": "为短促木地板脚步声编写的留白型五声音型；音乐为作者创作，并非当地传统旋律。",
+        "music_rule": {
+          "scale_notes": [
+            "A4",
+            "C5",
+            "D5",
+            "E5",
+            "G5",
+            "A5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 2,
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            null,
+            {
+              "note": 3,
+              "velocity": 0.25
+            },
+            {
+              "note": 1,
+              "duration": "2n",
+              "velocity": 0.27
+            }
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "velocity": 0.27
+            },
+            null,
+            {
+              "note": 4,
+              "velocity": 0.31
+            },
+            {
+              "note": 5,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 3,
+              "velocity": 0.25
+            },
+            {
+              "note": 2,
+              "velocity": 0.24
+            },
+            null
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 2,
+              "velocity": 0.27
+            },
+            null,
+            {
+              "note": 3,
+              "velocity": 0.25
+            },
+            {
+              "note": 1,
+              "velocity": 0.24
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "2n",
+              "velocity": 0.27
+            }
+          ],
+          "chord_progression": [
+            [
+              "A2",
+              "E3",
+              "A3",
+              "C4"
+            ],
+            [
+              "D3",
+              "A3",
+              "D4",
+              "G4"
+            ],
+            [
+              "C3",
+              "G3",
+              "C4",
+              "E4"
+            ],
+            [
+              "A2",
+              "E3",
+              "A3",
+              "C4"
+            ]
+          ],
+          "bass_notes": [
+            "A1",
+            "E2",
+            "D2",
+            "A2",
+            "C2",
+            "G2",
+            "A1",
+            "E2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "E4",
+            "G4",
+            "A4",
+            "C5",
+            "D5"
+          ],
+          "counter_pattern": [
+            null,
+            1,
+            null,
+            null,
+            2,
+            null,
+            null,
+            0,
+            3,
+            null,
+            2,
+            null,
+            null,
+            1,
+            null,
+            0
+          ],
+          "tempo_bpm": 52,
+          "swing": 0.04,
+          "lead_step": "4n",
+          "bass_step": "2n",
+          "arrangement": {
+            "lead": {
+              "label": "木质 FM 击音",
+              "wave": "triangle4",
+              "harmonicity": 1.4,
+              "modulation_index": 0.75,
+              "attack": 0.026,
+              "decay": 0.4,
+              "release": 0.82,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "短句木质回应",
+              "wave": "triangle8",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "薄雾和弦",
+              "wave": "sine",
+              "attack": 1.15,
+              "release": 3.2,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "克制低音",
+              "wave": "triangle",
+              "filter_hz": 205,
+              "attack": 0.08,
+              "release": 1.1,
+              "volume_db": -19
+            },
+            "delay_wet": 0.08,
+            "reverb_wet": 0.18
+          }
+        }
+      },
+      "country": {
+        "name": "日本"
+      },
+      "art_direction": {
+        "title": "让时间从水平线显影",
+        "text": "借杉本博司《海景》系列对水平线、长时观看与微妙明暗的探索，创作一座反射性庭园。水池并非寺院实景复原；它让每次脚步触发的涟漪成为时间的可见刻度。",
+        "reference": "Hiroshi Sugimoto · MoMA collection",
+        "source_url": "https://www.moma.org/collection/works/165893",
+        "lens_name": "Sugimoto · 静观水面",
+        "lens_principle": "水平线、反射与持续观看",
+        "story_source": "https://www.daikakuji.or.jp/english/scene/",
+        "story_source_label": "大觉寺官方说明",
+        "mechanism_id": "lantern",
+        "mechanism_label": "✳ 点亮石灯笼",
+        "mechanism_on": "灯笼点亮 · 水面开始回应",
+        "mechanism_off": "灯笼熄灭"
+      },
+      "curatorial_phase": "19:00 · 回廊入暮"
+    },
+    {
+      "id": "vernon-jackson-nyc",
+      "title": "Vernon Blvd · 7 号线",
+      "subtitle": "QUEENS, NEW YORK · A TRANSIT TRACE",
+      "coordinates": {
+        "latitude": 40.7425,
+        "longitude": -73.953,
+        "precision": "Vernon Blvd–Jackson Ave station coordinate"
+      },
+      "story": "高架列车把城市切成明暗交替的片段。这里借建筑与光的关系谈陌生人短暂共处；配乐是本作品原创，不将任何音乐家的个人经历或风格当作地点事实。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "metro",
+        "palette": [
+          "#11182E",
+          "#515673",
+          "#FFB46A"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "midtown skyline",
+          "elevated rail",
+          "subway car",
+          "station platform",
+          "signal lamps",
+          "street grid",
+          "steam vents",
+          "antenna spire",
+          "lit windows",
+          "sonic orbit"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/a/a6/7train_arriving.ogv",
+        "source_url": "https://commons.wikimedia.org/wiki/File:7train_arriving.ogv",
+        "creator": "Dschwen",
+        "license": "CC BY-SA 2.5",
+        "authored_rule": "以地铁进站录音为声景底层，叠加作者创作的低速五声音型；音阶不代表纽约声学规律。",
+        "music_rule": {
+          "scale_notes": [
+            "C4",
+            "D4",
+            "F4",
+            "G4",
+            "Bb4",
+            "C5",
+            "D5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "velocity": 0.34
+            },
+            null,
+            {
+              "note": 2,
+              "velocity": 0.31
+            },
+            {
+              "note": 3,
+              "duration": "4n",
+              "velocity": 0.37
+            },
+            null,
+            {
+              "note": 4,
+              "velocity": 0.35
+            },
+            {
+              "note": 3,
+              "velocity": 0.29
+            },
+            {
+              "note": 1,
+              "duration": "4n",
+              "velocity": 0.3
+            }
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "velocity": 0.31
+            },
+            {
+              "note": 3,
+              "velocity": 0.34
+            },
+            null,
+            {
+              "note": 4,
+              "velocity": 0.37
+            },
+            {
+              "note": 5,
+              "duration": "4n",
+              "velocity": 0.34
+            },
+            null,
+            {
+              "note": 3,
+              "velocity": 0.29
+            },
+            {
+              "note": 1,
+              "velocity": 0.31
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 6,
+              "velocity": 0.34
+            },
+            null,
+            {
+              "note": 5,
+              "velocity": 0.33
+            },
+            {
+              "note": 4,
+              "velocity": 0.31
+            },
+            {
+              "note": 3,
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 1,
+              "velocity": 0.27
+            },
+            {
+              "note": 0,
+              "duration": "2n",
+              "velocity": 0.33
+            }
+          ],
+          "chord_progression": [
+            [
+              "C3",
+              "G3",
+              "Bb3",
+              "D4"
+            ],
+            [
+              "F3",
+              "C4",
+              "F4",
+              "G4"
+            ],
+            [
+              "Bb2",
+              "F3",
+              "Bb3",
+              "F4"
+            ],
+            [
+              "C3",
+              "G3",
+              "C4",
+              "F4"
+            ]
+          ],
+          "bass_notes": [
+            "C2",
+            "G2",
+            "F2",
+            "C3",
+            "Bb1",
+            "F2",
+            "C2",
+            "G2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "G3",
+            "Bb3",
+            "C4",
+            "D4",
+            "F4"
+          ],
+          "counter_pattern": [
+            null,
+            0,
+            null,
+            1,
+            null,
+            2,
+            null,
+            1,
+            3,
+            null,
+            4,
+            null,
+            3,
+            null,
+            1,
+            null
+          ],
+          "tempo_bpm": 68,
+          "swing": 0.16,
+          "lead_step": "8n",
+          "bass_step": "4n",
+          "arrangement": {
+            "lead": {
+              "label": "明亮 FM 脉冲",
+              "wave": "sawtooth2",
+              "harmonicity": 1.8,
+              "modulation_index": 1.5,
+              "attack": 0.006,
+              "decay": 0.32,
+              "release": 0.62,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "切分三角回应",
+              "wave": "triangle4",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "城市宽幅和弦",
+              "wave": "triangle",
+              "attack": 0.42,
+              "release": 1.8,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "清晰低通低音",
+              "wave": "triangle",
+              "filter_hz": 430,
+              "attack": 0.025,
+              "release": 0.55,
+              "volume_db": -19
+            },
+            "delay_wet": 0.16,
+            "reverb_wet": 0.2
+          }
+        }
+      },
+      "country": {
+        "name": "美国"
+      },
+      "art_direction": {
+        "title": "暗街里的一扇亮窗",
+        "text": "借爱德华·霍普作品中由建筑、几何光线和留白构成的城市情绪作原创转译。高架轨道的冷光与窗内暖光形成距离感；不复刻《夜游者》，也不声称这幅画描绘此地。",
+        "reference": "Edward Hopper · Nighthawks, Art Institute of Chicago",
+        "source_url": "https://archive.artic.edu/hopper/artwork/111628",
+        "lens_name": "Hopper · 窗与城市之光",
+        "lens_principle": "建筑几何、明暗秩序与都市距离",
+        "mechanism_id": "train",
+        "mechanism_label": "▷ 让列车驶过",
+        "mechanism_on": "列车正在运行",
+        "mechanism_off": "列车停靠"
+      },
+      "curatorial_phase": "23:00 · 城市深夜"
+    },
+    {
+      "id": "rosnaes-denmark",
+      "title": "Røsnæs · 退潮声",
+      "subtitle": "KALUNDBORG FJORD · SHORELINE",
+      "coordinates": {
+        "latitude": 55.748,
+        "longitude": 10.878,
+        "precision": "Røsnæs peninsula approximate pin; Commons recording describes the fjord shore"
+      },
+      "story": "中等海浪在 Kalundborg Fjord 的 Røsnæs 岸边冲刷碎石，再缓缓退回海中。原创乐句以呼吸般的长音回应潮汐起落。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "atlantic",
+        "palette": [
+          "#16303d",
+          "#728a88",
+          "#d9b37d"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "Kalundborg Fjord tide shelf",
+          "Røsnæs headland",
+          "stone shore",
+          "retreating wave line",
+          "foam arc",
+          "distant vessel light",
+          "sea arch",
+          "wind-carved ridge",
+          "tide-pool mirror",
+          "salt-wind ribbons"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Oceanwavescrushing.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg",
+        "creator": "Luftrum",
+        "license": "CC BY 3.0",
+        "authored_rule": "两分钟 Røsnæs 岸边碎石海浪录音；坐标是海岬近似点。原创配乐使用缓慢上行五声音型，不模拟地理规律。",
+        "music_rule": {
+          "scale_notes": [
+            "D4",
+            "E4",
+            "G4",
+            "A4",
+            "B4",
+            "D5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 3,
+              "duration": "4n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 4,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.29
+            },
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.29
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.30000000000000004
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.28
+            }
+          ],
+          "chord_progression": [
+            [
+              "D3",
+              "A3",
+              "D4",
+              "F#4"
+            ],
+            [
+              "G2",
+              "D3",
+              "G3",
+              "B3"
+            ],
+            [
+              "A2",
+              "E3",
+              "A3",
+              "C#4"
+            ],
+            [
+              "G2",
+              "D3",
+              "G3",
+              "B3"
+            ]
+          ],
+          "bass_notes": [
+            "D2",
+            "A2",
+            "G1",
+            "D2",
+            "A1",
+            "E2",
+            "G1",
+            "D2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "A3",
+            "B3",
+            "D4",
+            "E4",
+            "G4"
+          ],
+          "counter_pattern": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            1,
+            null,
+            null,
+            2,
+            null,
+            null,
+            3,
+            null,
+            null,
+            4,
+            null
+          ],
+          "tempo_bpm": 54,
+          "swing": 0.08,
+          "lead_step": "8n",
+          "bass_step": "2n",
+          "arrangement": {
+            "lead": {
+              "label": "海盐泛音钟",
+              "wave": "sine",
+              "harmonicity": 2.3,
+              "modulation_index": 1.25,
+              "attack": 0.018,
+              "decay": 0.56,
+              "release": 1.72,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "稀疏回声回应",
+              "wave": "sine2",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "缓慢展开和弦",
+              "wave": "sine",
+              "attack": 1.35,
+              "release": 3.4,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "圆润岸线低音",
+              "wave": "triangle",
+              "filter_hz": 225,
+              "attack": 0.07,
+              "release": 1.25,
+              "volume_db": -19
+            },
+            "delay_wet": 0.1,
+            "reverb_wet": 0.26
+          }
+        }
+      },
+      "country": {
+        "name": "丹麦"
+      },
+      "art_direction": {
+        "title": "让潮汐留下空白",
+        "text": "以 Hammershøi 室内画中克制的明暗与留白作为构图参照，把低对比灰蓝、水平层次与退潮间隙转译成原创海岸场景；这不是当地传统的复现。声音艺术参照 Jana Winderen 对水下声学与非人类生命的聆听实践。",
+        "reference": "Vilhelm Hammershøi",
+        "source_url": "https://open.smk.dk/en/artwork/image/KMS8677",
+        "sound_reference": "Jana Winderen",
+        "sound_reference_source_url": "https://www.janawinderen.com/information",
+        "lens_name": "Hammershøi · 静室的光",
+        "mechanism_id": "resonator",
+        "mechanism_name": "tide",
+        "mechanism_label": "↕ 拨动退潮声",
+        "mechanism_on": "潮线正在回落",
+        "mechanism_off": "恢复潮线"
+      },
+      "curatorial_phase": "16:00 · 退潮之后"
+    },
+    {
+      "id": "doi-suthep-chiang-mai",
+      "title": "素贴山雨夜",
+      "subtitle": "CHIANG MAI · MONSOON NIGHT",
+      "coordinates": {
+        "latitude": 18.820633,
+        "longitude": 98.954245,
+        "precision": "source camera location"
+      },
+      "story": "雨季午夜，素贴山脚的雨滴、蛙鸣与虫声交织成密集的夜色。原创乐句以稀疏木质音色回应录音的脉冲。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "mountain",
+        "palette": [
+          "#172b3b",
+          "#627b72",
+          "#d9ad79"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "Doi Suthep ridge",
+          "rain veil",
+          "temple stairway",
+          "hilltop chedi",
+          "cloud bands",
+          "frog-call rings",
+          "wet stone terrace",
+          "banyan canopy",
+          "amber shrine lamp",
+          "monsoon pools"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2013-07-24_00-19-04hrs_Chiang_Mai_Chang_Khien_rain_animal_sounds_night_time.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2013-07-24_00-19-04hrs_Chiang_Mai_Chang_Khien_rain_animal_sounds_night_time.ogg",
+        "creator": "Takeaway",
+        "license": "CC BY-SA 3.0",
+        "authored_rule": "作者创作的五声调式配乐；录音坐标来自素贴山脚 Chang Khien 的原始记录。",
+        "music_rule": {
+          "scale_notes": [
+            "A3",
+            "C4",
+            "D4",
+            "E4",
+            "G4",
+            "A4"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.33
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.33
+            },
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "4n",
+              "velocity": 0.3
+            }
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            null
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.28
+            }
+          ],
+          "chord_progression": [
+            [
+              "A2",
+              "E3",
+              "A3",
+              "C4"
+            ],
+            [
+              "D3",
+              "A3",
+              "D4",
+              "F4"
+            ],
+            [
+              "G2",
+              "D3",
+              "G3",
+              "B3"
+            ],
+            [
+              "A2",
+              "E3",
+              "A3",
+              "C4"
+            ]
+          ],
+          "bass_notes": [
+            "A1",
+            "E2",
+            "D2",
+            "A2",
+            "G1",
+            "D2",
+            "A1",
+            "E2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "E4",
+            "G4",
+            "A4",
+            "C5",
+            "D5"
+          ],
+          "counter_pattern": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            2,
+            null,
+            null,
+            3,
+            null,
+            null,
+            1,
+            null,
+            0,
+            null,
+            null
+          ],
+          "tempo_bpm": 58,
+          "swing": 0.14,
+          "lead_step": "4n",
+          "bass_step": "2n",
+          "arrangement": {
+            "lead": {
+              "label": "雾气 FM 长音",
+              "wave": "sine",
+              "harmonicity": 1.15,
+              "modulation_index": 0.55,
+              "attack": 0.052,
+              "decay": 0.8,
+              "release": 1.85,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "雨点三角回应",
+              "wave": "triangle8",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "雨幕和弦",
+              "wave": "triangle",
+              "attack": 1.4,
+              "release": 3.5,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "柔和低通低音",
+              "wave": "triangle",
+              "filter_hz": 190,
+              "attack": 0.1,
+              "release": 1.5,
+              "volume_db": -19
+            },
+            "delay_wet": 0.08,
+            "reverb_wet": 0.24
+          }
+        }
+      },
+      "country": {
+        "name": "泰国"
+      },
+      "art_direction": {
+        "title": "雨把远近折叠起来",
+        "text": "以 Apichatpong 电影里非线性的记忆与梦境感作为叙事参照：雨幕遮断山体，远近声层交替浮现。画面是本作品的原创转译，不代表泰北地方艺术传统。",
+        "reference": "Apichatpong Weerasethakul",
+        "source_url": "https://www.walkerart.org/press-releases/apichatpong-weerasethakul-palme-dor-winning-artist-and-filmmaker-returns-to-the-walker-art-center/",
+        "lens_name": "Apichatpong · 梦与记忆",
+        "mechanism_id": "resonator",
+        "mechanism_name": "rain",
+        "mechanism_label": "✧ 唤起雨幕",
+        "mechanism_on": "雨幕正在显影",
+        "mechanism_off": "让雨声退远"
+      },
+      "curatorial_phase": "04:30 · 雨前山色"
+    },
+    {
+      "id": "koh-tao-thailand",
+      "title": "龟岛蝉鸣",
+      "subtitle": "KO TAO · TROPICAL DUSK",
+      "coordinates": {
+        "latitude": 10.111053,
+        "longitude": 99.835483,
+        "precision": "source camera location"
+      },
+      "story": "黄昏后，龟岛的蝉鸣像一道连续的光带。乐句留出长音与空拍，让高频虫鸣拥有自己的空间。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "island",
+        "palette": [
+          "#133442",
+          "#32847d",
+          "#e5b36e"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "Koh Tao reef shelf",
+          "palm silhouettes",
+          "limestone cove",
+          "coral fans",
+          "longtail boat",
+          "dusk sun disc",
+          "bioluminescent plankton",
+          "island trail",
+          "tide pool",
+          "cicada pulse rings"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Calling_of_Cicads_on_Ko_Tao%2C_Thailand_1.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Calling_of_Cicads_on_Ko_Tao,_Thailand_1.ogg",
+        "creator": "Amada44",
+        "license": "CC BY-SA 3.0",
+        "authored_rule": "作者创作的柔和五声音型；蝉鸣本身保留为原始现场声，不被描述为音乐。",
+        "music_rule": {
+          "scale_notes": [
+            "E4",
+            "G4",
+            "A4",
+            "B4",
+            "D5",
+            "E5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.33
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            {
+              "note": 4,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "4n",
+              "velocity": 0.29
+            },
+            {
+              "note": 4,
+              "duration": "8n",
+              "velocity": 0.32
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.29
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.28
+            }
+          ],
+          "chord_progression": [
+            [
+              "E3",
+              "B3",
+              "E4",
+              "G4"
+            ],
+            [
+              "A2",
+              "E3",
+              "A3",
+              "C4"
+            ],
+            [
+              "D3",
+              "A3",
+              "D4",
+              "F#4"
+            ],
+            [
+              "E3",
+              "B3",
+              "E4",
+              "G4"
+            ]
+          ],
+          "bass_notes": [
+            "E2",
+            "B2",
+            "A1",
+            "E2",
+            "D2",
+            "A2",
+            "E2",
+            "B2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "B3",
+            "D4",
+            "E4",
+            "G4",
+            "A4"
+          ],
+          "counter_pattern": [
+            0,
+            null,
+            1,
+            null,
+            2,
+            null,
+            1,
+            3,
+            null,
+            2,
+            4,
+            null,
+            3,
+            null,
+            1,
+            null
+          ],
+          "tempo_bpm": 62,
+          "swing": 0.11,
+          "lead_step": "8n",
+          "bass_step": "4n",
+          "arrangement": {
+            "lead": {
+              "label": "热带三角泛音",
+              "wave": "triangle8",
+              "harmonicity": 2.75,
+              "modulation_index": 2.1,
+              "attack": 0.012,
+              "decay": 0.5,
+              "release": 1.18,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "疏落颗粒回应",
+              "wave": "triangle8",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "轻波和弦",
+              "wave": "sine",
+              "attack": 0.82,
+              "release": 2.5,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "弹性低音",
+              "wave": "triangle",
+              "filter_hz": 310,
+              "attack": 0.045,
+              "release": 0.72,
+              "volume_db": -19
+            },
+            "delay_wet": 0.12,
+            "reverb_wet": 0.2
+          }
+        }
+      },
+      "country": {
+        "name": "泰国"
+      },
+      "art_direction": {
+        "title": "让水面成为节拍器",
+        "text": "借 Hockney 对泳池反光、图案化水面与多重视角的探索，转译成原创的明亮海面与蝉鸣节律；此视觉参照不等同于当地传统。",
+        "reference": "David Hockney",
+        "source_url": "https://shop.tate.org.uk/david-hockney-the-sunbather--exhibition-print/19613.html",
+        "lens_name": "Hockney · 水面与视角",
+        "mechanism_id": "resonator",
+        "mechanism_name": "cicada",
+        "mechanism_label": "◉ 唤醒蝉鸣脉冲",
+        "mechanism_on": "蝉鸣正在聚成节律",
+        "mechanism_off": "让蝉鸣散回夜色"
+      },
+      "curatorial_phase": "12:00 · 日照正盛"
+    },
+    {
+      "id": "guadeloupe-rainforest",
+      "title": "瓜德罗普雨林",
+      "subtitle": "BASSE-TERRE · RAINFOREST WALK",
+      "coordinates": {
+        "latitude": 16.05,
+        "longitude": -61.68,
+        "precision": "Basse-Terre island-level approximate pin; recording describes Guadeloupe rainforest"
+      },
+      "story": "一段穿行瓜德罗普雨林的鸟鸣录音，留下脚步之外的层叠回响。配乐以清透音符和低声部构成穿林般的纵深。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "rainforest",
+        "palette": [
+          "#102b2b",
+          "#527e63",
+          "#d0bc76"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "Basse-Terre canopy",
+          "heliconia leaves",
+          "bird-call spires",
+          "fern terraces",
+          "rain beads",
+          "liana arches",
+          "volcanic ravine",
+          "mossy stones",
+          "sunbreak shaft",
+          "forest floor path"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Walk_in_the_rainforest.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg",
+        "creator": "ezwa",
+        "license": "Public domain",
+        "authored_rule": "录音描述为瓜德罗普雨林步行声；地图点位只标示 Basse-Terre 岛级区域，不冒充录音精确位置。原创配乐以鸟鸣间隙为灵感。",
+        "music_rule": {
+          "scale_notes": [
+            "C4",
+            "D4",
+            "F4",
+            "G4",
+            "A4",
+            "C5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.33
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 3,
+              "duration": "4n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 4,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 4,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.32
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.29
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.28
+            }
+          ],
+          "chord_progression": [
+            [
+              "C3",
+              "G3",
+              "C4",
+              "E4"
+            ],
+            [
+              "F2",
+              "C3",
+              "F3",
+              "A3"
+            ],
+            [
+              "G2",
+              "D3",
+              "G3",
+              "B3"
+            ],
+            [
+              "C3",
+              "G3",
+              "C4",
+              "E4"
+            ]
+          ],
+          "bass_notes": [
+            "C2",
+            "G2",
+            "F1",
+            "C2",
+            "G1",
+            "D2",
+            "C2",
+            "G2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "G3",
+            "A3",
+            "C4",
+            "D4",
+            "F4"
+          ],
+          "counter_pattern": [
+            null,
+            0,
+            null,
+            1,
+            null,
+            null,
+            2,
+            null,
+            3,
+            null,
+            null,
+            2,
+            null,
+            1,
+            null,
+            0
+          ],
+          "tempo_bpm": 56,
+          "swing": 0.06,
+          "lead_step": "8n",
+          "bass_step": "2n",
+          "arrangement": {
+            "lead": {
+              "label": "暖木 FM 击音",
+              "wave": "triangle2",
+              "harmonicity": 1.25,
+              "modulation_index": 0.65,
+              "attack": 0.022,
+              "decay": 0.42,
+              "release": 0.92,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "鸟鸣间隙回应",
+              "wave": "sine2",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "丰润和弦",
+              "wave": "triangle",
+              "attack": 0.65,
+              "release": 2.3,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "柔韧低音",
+              "wave": "triangle",
+              "filter_hz": 360,
+              "attack": 0.04,
+              "release": 0.72,
+              "volume_db": -19
+            },
+            "delay_wet": 0.12,
+            "reverb_wet": 0.19
+          }
+        }
+      },
+      "country": {
+        "name": "法国",
+        "subdivision": "瓜德罗普（海外省）"
+      },
+      "art_direction": {
+        "title": "让不可见的生命显形",
+        "text": "参照 Rousseau 将植物观察与想象重新拼合的层叠构图。Rousseau 从未到过真实丛林，因此这里明确作为原创想象性转译，不作为瓜德罗普生态的写实描绘。",
+        "reference": "Henri Rousseau",
+        "source_url": "https://www.nga.gov/artworks/61253-tropical-forest-monkeys",
+        "lens_name": "Rousseau · 想象丛林",
+        "mechanism_id": "resonator",
+        "mechanism_name": "canopy",
+        "mechanism_label": "✦ 呼唤林冠回声",
+        "mechanism_on": "林冠回声正在回应",
+        "mechanism_off": "回到林下静听"
+      },
+      "curatorial_phase": "02:30 · 林冠深夜"
+    },
+    {
+      "id": "royal-natal-south-africa",
+      "title": "皇家纳塔尔 · 黎明合唱",
+      "subtitle": "DRAKENSBERG · DAWN CHORUS",
+      "coordinates": {
+        "latitude": -28.7,
+        "longitude": 28.95,
+        "precision": "Royal Natal National Park approximate centroid"
+      },
+      "story": "皇家纳塔尔国家公园的晨鸟合唱由英国图书馆收藏的录音带来。高地山脊、晨光与鸟声构成这段从夜色过渡到白昼的微缩旅程。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "highland",
+        "palette": [
+          "#182c3e",
+          "#718b85",
+          "#e9bd7d"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "Drakensberg escarpment",
+          "amphitheatre ridge",
+          "dawn halo",
+          "alpine grass steps",
+          "birdsong arc",
+          "highland stream",
+          "cloud shelf",
+          "basalt spires",
+          "sunrise pool",
+          "proteas in bloom"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Royal_Natal_National_Park_dawn_chorus_%28W1CDR0001146_BD3%29.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Royal_Natal_National_Park_dawn_chorus_(W1CDR0001146_BD3).ogg",
+        "creator": "David Watts · British Library collection",
+        "license": "CC BY 4.0",
+        "authored_rule": "British Library 典藏的皇家纳塔尔国家公园晨鸟录音；坐标为公园近似中心。原创五声音阶配乐表现晨光逐层出现，不模拟当地传统音乐。",
+        "music_rule": {
+          "scale_notes": [
+            "G3",
+            "A3",
+            "C4",
+            "D4",
+            "E4",
+            "G4"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.31
+            },
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.29
+            },
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.29
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.30000000000000004
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.28
+            }
+          ],
+          "chord_progression": [
+            [
+              "G2",
+              "D3",
+              "G3",
+              "B3"
+            ],
+            [
+              "C3",
+              "G3",
+              "C4",
+              "E4"
+            ],
+            [
+              "D3",
+              "A3",
+              "D4",
+              "F#4"
+            ],
+            [
+              "G2",
+              "D3",
+              "G3",
+              "B3"
+            ]
+          ],
+          "bass_notes": [
+            "G1",
+            "D2",
+            "C2",
+            "G2",
+            "D2",
+            "A2",
+            "G1",
+            "D2"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "D4",
+            "E4",
+            "G4",
+            "A4",
+            "C5"
+          ],
+          "counter_pattern": [
+            0,
+            null,
+            null,
+            null,
+            1,
+            null,
+            null,
+            2,
+            null,
+            null,
+            3,
+            null,
+            null,
+            4,
+            null,
+            null
+          ],
+          "tempo_bpm": 52,
+          "swing": 0.09,
+          "lead_step": "4n",
+          "bass_step": "2n",
+          "arrangement": {
+            "lead": {
+              "label": "远距泛音钟",
+              "wave": "sine",
+              "harmonicity": 3.45,
+              "modulation_index": 1.45,
+              "attack": 0.025,
+              "decay": 0.68,
+              "release": 1.92,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "山脊回应音",
+              "wave": "triangle4",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "开阔长和弦",
+              "wave": "sine",
+              "attack": 1.5,
+              "release": 4.2,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "缓行低音",
+              "wave": "triangle",
+              "filter_hz": 215,
+              "attack": 0.08,
+              "release": 1.4,
+              "volume_db": -19
+            },
+            "delay_wet": 0.1,
+            "reverb_wet": 0.25
+          }
+        }
+      },
+      "country": {
+        "name": "南非"
+      },
+      "art_direction": {
+        "title": "让黎明以痕迹推进",
+        "text": "以 Kentridge 绘画与动画中可见的修改痕迹作为时间表达参照，让山脊由暗到亮逐层显影；场景为原创转译，不复刻作品或当地视觉传统。",
+        "reference": "William Kentridge",
+        "source_url": "https://www.kentridge.studio/william-kentridge-projects/drawings-for-projection/",
+        "lens_name": "Kentridge · 炭笔与时间",
+        "mechanism_id": "resonator",
+        "mechanism_name": "dawn",
+        "mechanism_label": "☼ 推进黎明",
+        "mechanism_on": "天光正在越过山脊",
+        "mechanism_off": "让山谷回到暮色"
+      },
+      "curatorial_phase": "06:00 · 破晓"
+    },
+    {
+      "id": "alameda-mexico-city",
+      "title": "Alameda 城市晨声",
+      "subtitle": "MEXICO CITY · SUNDAY MORNING",
+      "coordinates": {
+        "latitude": 19.4361,
+        "longitude": -99.1442,
+        "precision": "Alameda Central vicinity, approximate recording-area pin"
+      },
+      "story": "Alameda Central 附近的晨间录音里，喷泉、远处的城市声与音乐同时出现。配乐用明亮切分与缓慢和弦，邀请你在层次间游走。",
+      "provenance_status": "public_sample",
+      "visual": {
+        "biome": "plaza",
+        "palette": [
+          "#23233b",
+          "#6f7288",
+          "#e1b777"
+        ],
+        "scene_model": "procedural-low-poly-diorama",
+        "elements": [
+          "Alameda fountain",
+          "tree-lined promenade",
+          "historic arcade",
+          "bell tower",
+          "morning plaza tiles",
+          "bench silhouettes",
+          "water jets",
+          "street-music halo",
+          "sunlit rooftops",
+          "city sound rings"
+        ]
+      },
+      "audio": {
+        "field_recording": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Sunday_in_the_center_of_Mexico_City_%28close_to_Alameda_Park%29%2C_Schoeps_MS_Setup.flac/Sunday_in_the_center_of_Mexico_City_%28close_to_Alameda_Park%29%2C_Schoeps_MS_Setup.flac.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_center_of_Mexico_City_(close_to_Alameda_Park),_Schoeps_MS_Setup.flac",
+        "creator": "Felix Blume",
+        "license": "CC0 1.0",
+        "authored_rule": "录音地点描述为墨西哥城中心 Alameda 公园附近阳台；坐标标示录音区域近似点。原创配乐突出喷泉与远声之间的节奏层次。",
+        "music_rule": {
+          "scale_notes": [
+            "F4",
+            "G4",
+            "A4",
+            "C5",
+            "D5",
+            "F5"
+          ],
+          "melody_a": [
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.33
+            },
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "4n",
+              "velocity": 0.3
+            },
+            {
+              "note": 4,
+              "duration": "8n",
+              "velocity": 0.33
+            },
+            null,
+            {
+              "note": 2,
+              "duration": "8n",
+              "velocity": 0.3
+            },
+            {
+              "note": 1,
+              "duration": "4n",
+              "velocity": 0.3
+            }
+          ],
+          "melody_b": [
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.32
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.29
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.29
+            },
+            {
+              "note": 0,
+              "duration": "4n",
+              "velocity": 0.29
+            }
+          ],
+          "melody_cadence": [
+            {
+              "note": 4,
+              "duration": "4n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 3,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            {
+              "note": 2,
+              "duration": "4n",
+              "velocity": 0.28
+            },
+            {
+              "note": 1,
+              "duration": "8n",
+              "velocity": 0.31
+            },
+            null,
+            {
+              "note": 0,
+              "duration": "8n",
+              "velocity": 0.28
+            },
+            null
+          ],
+          "chord_progression": [
+            [
+              "F3",
+              "C4",
+              "F4",
+              "A4"
+            ],
+            [
+              "Bb2",
+              "F3",
+              "Bb3",
+              "D4"
+            ],
+            [
+              "C3",
+              "G3",
+              "C4",
+              "E4"
+            ],
+            [
+              "F3",
+              "C4",
+              "F4",
+              "A4"
+            ]
+          ],
+          "bass_notes": [
+            "F2",
+            "C3",
+            "Bb1",
+            "F2",
+            "C2",
+            "G2",
+            "F2",
+            "C3"
+          ],
+          "bass_pattern": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "counter_notes": [
+            "A3",
+            "C4",
+            "D4",
+            "F4",
+            "G4"
+          ],
+          "counter_pattern": [
+            0,
+            null,
+            1,
+            null,
+            null,
+            2,
+            3,
+            null,
+            4,
+            null,
+            3,
+            null,
+            2,
+            null,
+            1,
+            null
+          ],
+          "tempo_bpm": 70,
+          "swing": 0.18,
+          "lead_step": "8n",
+          "bass_step": "4n",
+          "arrangement": {
+            "lead": {
+              "label": "短促 FM 拨弦",
+              "wave": "square2",
+              "harmonicity": 1.65,
+              "modulation_index": 1.35,
+              "attack": 0.004,
+              "decay": 0.28,
+              "release": 0.56,
+              "volume_db": -14
+            },
+            "response": {
+              "label": "街声切分回应",
+              "wave": "triangle8",
+              "attack": 0.025,
+              "decay": 0.32,
+              "release": 0.9,
+              "volume_db": -20
+            },
+            "harmony": {
+              "label": "流动和弦",
+              "wave": "triangle",
+              "attack": 0.5,
+              "release": 2.1,
+              "volume_db": -19
+            },
+            "bass": {
+              "label": "脉动低音",
+              "wave": "triangle",
+              "filter_hz": 390,
+              "attack": 0.025,
+              "release": 0.6,
+              "volume_db": -19
+            },
+            "delay_wet": 0.17,
+            "reverb_wet": 0.18
+          }
+        }
+      },
+      "country": {
+        "name": "墨西哥"
+      },
+      "art_direction": {
+        "title": "广场是一间没有屋顶的房间",
+        "text": "以 Barragán 建筑中对色彩、光与水的组织为形式参照，把喷泉与几何色面重组为原创公共空间；不是墨西哥传统建筑的代表性复原。",
+        "reference": "Luis Barragán",
+        "source_url": "https://www.barragan-foundation.org/luis-barragan/life",
+        "lens_name": "Barragán · 色面与光",
+        "mechanism_id": "resonator",
+        "mechanism_name": "fountain",
+        "mechanism_label": "✺ 唤醒喷泉",
+        "mechanism_on": "喷泉正在形成节拍",
+        "mechanism_off": "让水声归于平静"
+      },
+      "curatorial_phase": "08:00 · 广场清晨"
+    }
+  ]
+}
