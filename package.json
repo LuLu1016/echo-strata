@@ -1,0 +1,21 @@
+{
+  "name": "echo-strata",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An interactive artwork about place, sound, and memory.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "three": "^0.187.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
